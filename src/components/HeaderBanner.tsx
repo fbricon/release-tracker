@@ -1,4 +1,4 @@
-import { Sun, Moon, GitBranch, RefreshCw } from "lucide-react";
+import { GitBranch, Moon, RefreshCw, Sun } from "lucide-react";
 import type { ThemeColors, ThemeMode } from "../theme";
 
 interface Props {
@@ -124,6 +124,7 @@ export function HeaderBanner({
           </div>
         </div>
         <button
+          type="button"
           onClick={onToggleMode}
           style={{
             width: 36,

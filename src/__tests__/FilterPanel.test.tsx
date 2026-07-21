@@ -1,6 +1,6 @@
-import { describe, it, expect, vi } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { describe, expect, it, vi } from "vitest";
 import { FilterPanel } from "../components/FilterPanel";
 import { CATEGORIES } from "../theme";
 
@@ -89,8 +89,8 @@ describe("FilterPanel", () => {
         onRemoveExt={onRemoveExt}
       />,
     );
-    const ymlChip = screen.getByText("yml").closest(".rm-chip")!;
-    const removeBtn = ymlChip.querySelector("svg")!;
+    const ymlChip = screen.getByText("yml").closest(".rm-chip") as HTMLElement;
+    const removeBtn = ymlChip.querySelector("svg") as SVGElement;
     await user.click(removeBtn);
     expect(onRemoveExt).toHaveBeenCalledWith("yml");
   });

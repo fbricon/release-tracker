@@ -1,6 +1,6 @@
 import { ChevronDown } from "lucide-react";
-import { fmtBytes, fmtNum } from "../theme";
 import type { ReleaseAsset } from "../hooks/useReleases";
+import { fmtBytes, fmtNum } from "../theme";
 
 interface Props {
   version: string;
@@ -28,6 +28,7 @@ export function ReleaseRow({
   return (
     <div className="rm-card">
       <button
+        type="button"
         className="rm-row-btn"
         onClick={onToggle}
         style={{
