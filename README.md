@@ -34,7 +34,7 @@ Open http://localhost:5173 in your browser.
 
 ## Tech Stack
 
-- React 19 + TypeScript
+- React 19 + TypeScript 7
 - Vite
 - Bun (package manager & script runner)
 - Recharts (bar chart)
