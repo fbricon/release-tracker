@@ -1,4 +1,4 @@
-import { Settings2, ChevronDown, Search, Plus, X } from "lucide-react";
+import { ChevronDown, Plus, Search, Settings2, X } from "lucide-react";
 import type { Category } from "../theme";
 
 interface Props {
@@ -31,6 +31,7 @@ export function FilterPanel({
   return (
     <div className="rm-card" style={{ marginBottom: 24 }}>
       <button
+        type="button"
         className="rm-row-btn"
         onClick={onToggle}
         style={{
@@ -83,7 +84,8 @@ export function FilterPanel({
             }}
           >
             {allCategories.map((c) => (
-              <div
+              <button
+                type="button"
                 key={c.key}
                 className="rm-chip"
                 data-on={catState[c.key]}
@@ -100,7 +102,7 @@ export function FilterPanel({
                     }}
                   />
                 )}
-              </div>
+              </button>
             ))}
             <form
               onSubmit={onAddExt}

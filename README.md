@@ -14,31 +14,31 @@ A GitHub release download manifest — fetches release data from the GitHub Rele
 ## Getting Started
 
 ```bash
-pnpm install
-pnpm dev
+bun install
+bun run dev
 ```
 
 Open http://localhost:5173 in your browser.
 
 ## Scripts
 
-| Command             | Description                          |
-| ------------------- | ------------------------------------ |
-| `pnpm dev`          | Start Vite dev server                |
-| `pnpm build`        | Type-check and build for production  |
-| `pnpm test`         | Run tests                            |
-| `pnpm test:watch`   | Run tests in watch mode              |
-| `pnpm lint`         | Lint with ESLint                     |
-| `pnpm format`       | Format with Prettier                 |
-| `pnpm format:check` | Check formatting                     |
-| `pnpm check`        | Run tsc + eslint + tests             |
+| Command              | Description                          |
+| -------------------- | ------------------------------------ |
+| `bun run dev`        | Start Vite dev server                |
+| `bun run build`      | Type-check and build for production  |
+| `bun run test`       | Run tests                            |
+| `bun run test:watch` | Run tests in watch mode              |
+| `bun run lint`       | Lint and check formatting with Biome |
+| `bun run format`     | Format with Biome                    |
+| `bun run check`      | Run tsc + Biome + tests              |
 
 ## Tech Stack
 
 - React 19 + TypeScript
 - Vite
+- Bun (package manager & script runner)
 - Recharts (bar chart)
 - Lucide React (icons)
 - Tailwind CSS v4
 - Vitest + Testing Library
-- ESLint + Prettier
+- Biome (linting & formatting)

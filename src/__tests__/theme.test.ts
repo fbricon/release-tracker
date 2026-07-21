@@ -1,5 +1,5 @@
-import { describe, it, expect } from "vitest";
-import { categorize, fmtBytes, fmtNum, CATEGORIES } from "../theme";
+import { describe, expect, it } from "vitest";
+import { CATEGORIES, categorize, fmtBytes, fmtNum } from "../theme";
 
 describe("categorize", () => {
   it("matches tar.gz files", () => {

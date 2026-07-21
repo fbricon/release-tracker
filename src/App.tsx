@@ -1,19 +1,19 @@
-import { useState, useMemo, useCallback } from "react";
-import { Loader2, AlertTriangle } from "lucide-react";
-import {
-  THEME,
-  CATEGORIES,
-  categorize,
-  DEFAULT_REPO,
-  type ThemeMode,
-  type Category,
-} from "./theme";
-import { useReleases } from "./hooks/useReleases";
-import { HeaderBanner } from "./components/HeaderBanner";
-import { StatStrip } from "./components/StatStrip";
+import { AlertTriangle, Loader2 } from "lucide-react";
+import { useCallback, useMemo, useState } from "react";
 import { DownloadsChart } from "./components/DownloadsChart";
 import { FilterPanel } from "./components/FilterPanel";
+import { HeaderBanner } from "./components/HeaderBanner";
 import { ReleaseRow } from "./components/ReleaseRow";
+import { StatStrip } from "./components/StatStrip";
+import { useReleases } from "./hooks/useReleases";
+import {
+  CATEGORIES,
+  type Category,
+  categorize,
+  DEFAULT_REPO,
+  THEME,
+  type ThemeMode,
+} from "./theme";
 
 export default function App() {
   const [mode, setMode] = useState<ThemeMode>("light");
@@ -238,6 +238,7 @@ export default function App() {
                 {errorMsg}
               </div>
               <button
+                type="button"
                 onClick={reload}
                 className="rm-mono"
                 style={{
@@ -304,6 +305,7 @@ export default function App() {
               }}
             >
               {releases.map((r, i) => {
+                // biome-ignore lint/style/noNonNullAssertion: index always valid — releaseStats derived from same releases array
                 const stats = releaseStats[i]!;
                 return (
                   <ReleaseRow

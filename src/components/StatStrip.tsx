@@ -1,4 +1,4 @@
-import { Download, Package, Hash } from "lucide-react";
+import { Download, Hash, Package } from "lucide-react";
 import { fmtNum, type ThemeColors } from "../theme";
 
 interface Props {
